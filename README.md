@@ -41,4 +41,6 @@ ChatGPT was used as an AI-assisted learning and analysis support tool. The proje
 
 ## Conclusion
 This project demonstrates the use of data analysis techniques to explore workplace equality and understand how structured data can support informed observations and decision-making.
-![Workplace Equality Dashboard](workplace-equality-dashboard.png)
+## Dashboard Preview
+
+![Workplace Equality Dashboard](./Work%20Equality%20Dashboard.png)
